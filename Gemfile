@@ -93,7 +93,7 @@ end
 group :development do
   gem "web-console"
   # Deploys the images CI builds (config/deploy.yml and a file per destination).
-  gem "kamal", "~> 2.12", require: false
+  gem "kamal", "~> 2.13", require: false
 end
 
 group :test do
